@@ -18,6 +18,7 @@ Daily = last 24 hours (Monday covers Fri–Sun) · Weekly = last 7 days · Or wh
 5. **Analyse:** what happened → who feels it first → ripple → what it means for Hitech (Direct / Indirect / Low) → one angle.
 6. **Check for duplicates** against Market Radar.
 7. **Deliver** 3–7 items max. Fewer is fine. Never pad.
+8. **Bonus:** flag up to 3 new publication / guest-post prospects spotted on the way, only if they're relevant and not already in the outreach workbook.
 
 ## Output (per item, WhatsApp style)
 ```
